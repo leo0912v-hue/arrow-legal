@@ -4,6 +4,9 @@ Static GitHub Pages site for product privacy policies, support pages, and terms 
 
 ## Product pages
 
+- `arrowtory/privacy-policy.html`
+- `arrowtory/support.html`
+- `arrowtory/terms-of-use.html`
 - `meowline-island-escape/privacy-policy.html`
 - `meowline-island-escape/support.html`
 - `meowline-island-escape/terms-of-use.html`
@@ -16,6 +19,12 @@ Static GitHub Pages site for product privacy policies, support pages, and terms 
 - `up-line-escape/privacy-policy.html`
 - `up-line-escape/support.html`
 - `up-line-escape/terms-of-use.html`
+
+Public URLs for Arrowtory:
+
+- <https://leo0912v-hue.github.io/arrow-legal/arrowtory/privacy-policy.html>
+- <https://leo0912v-hue.github.io/arrow-legal/arrowtory/support.html>
+- <https://leo0912v-hue.github.io/arrow-legal/arrowtory/terms-of-use.html>
 
 Public URLs for UP LINE ESCAPE:
 
