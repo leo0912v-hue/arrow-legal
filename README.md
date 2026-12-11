@@ -4,6 +4,9 @@ Static GitHub Pages site for product privacy policies, support pages, and terms 
 
 ## Product pages
 
+- `arrow-flow-color-sort/privacy-policy.html`
+- `arrow-flow-color-sort/support.html`
+- `arrow-flow-color-sort/terms-of-use.html`
 - `arrowtory/privacy-policy.html`
 - `arrowtory/support.html`
 - `arrowtory/terms-of-use.html`
@@ -19,6 +22,14 @@ Static GitHub Pages site for product privacy policies, support pages, and terms 
 - `up-line-escape/privacy-policy.html`
 - `up-line-escape/support.html`
 - `up-line-escape/terms-of-use.html`
+
+Public URLs for Arrow Flow: Color Sort / 箭头流彩:
+
+- <https://leo0912v-hue.github.io/arrow-legal/arrow-flow-color-sort/privacy-policy.html>
+- <https://leo0912v-hue.github.io/arrow-legal/arrow-flow-color-sort/support.html>
+- <https://leo0912v-hue.github.io/arrow-legal/arrow-flow-color-sort/terms-of-use.html>
+
+These bilingual pages describe version 0.1.0 and later versions with the same data practices: offline gameplay and local saves, with no active advertising, analytics, attribution, purchases, or subscriptions. Update the policy with actual providers and required choices before introducing any data-processing SDK. Contact: `leo0912v@gmail.com`.
 
 Public URLs for Arrowtory:
 
