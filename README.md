@@ -47,6 +47,16 @@ Public URLs for UP LINE ESCAPE:
 - <https://leo0912v-hue.github.io/arrow-legal/up-line-escape/support.html>
 - <https://leo0912v-hue.github.io/arrow-legal/up-line-escape/terms-of-use.html>
 
+## Arrow Tales: Rush Out!
+
+- <https://leo0912v-hue.github.io/arrow-legal/arrow-tales-rush-out/privacy-policy.html>
+- <https://leo0912v-hue.github.io/arrow-legal/arrow-tales-rush-out/terms-of-use.html>
+- <https://leo0912v-hue.github.io/arrow-legal/arrow-tales-rush-out/support.html>
+
+English and Chinese pages, effective December 13, 2026. The game may display as `Arrow Tales`; its current Android identifier is `com.arrowtales.game`. The current offline implementation has 500 campaign levels, 25-piece scene collection, local coins and tools, check-ins, tasks, and Cookie Rally with 49 simulated opponents. The local nickname and built-in avatar are not uploaded. There is no game account, developer cloud save, active advertising, analytics, attribution, third-party crash reporting, in-app purchase, or subscription service. Optional video-bonus controls currently have no ad provider. Contact: `leo0912v@gmail.com`.
+
+These pages describe the current implementation; they do not enable or authorize future data services. Update actual providers, data, purposes, retention, privacy choices, and store disclosures before introducing materially different processing, and obtain any required consent.
+
 ## GitHub Pages setup
 
 The public `arrow-legal` repository publishes from the `main` branch root. Product pages are linked from `index.html` and share the repository's GitHub Pages domain.
