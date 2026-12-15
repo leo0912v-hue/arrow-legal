@@ -2,6 +2,14 @@
 
 Static GitHub Pages site for product privacy policies, support pages, and terms of use.
 
+## Yarn to Art
+
+English and Chinese pages for the offline 0.29.0 preview and later versions with the same data practices, updated December 16, 2026:
+
+- Privacy Policy: <https://leo0912v-hue.github.io/arrow-legal/yarn-to-art/privacy-policy.html>
+- Technical Support: <https://leo0912v-hue.github.io/arrow-legal/yarn-to-art/support.html>
+- Terms of Use: <https://leo0912v-hue.github.io/arrow-legal/yarn-to-art/terms-of-use.html>
+
 ## Product pages
 
 - `arrow-flow-color-match/privacy-policy.html`
