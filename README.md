@@ -2,6 +2,18 @@
 
 Static GitHub Pages site for product privacy policies, support pages, and terms of use.
 
+## Arrow Bloom: Cozy Puzzle
+
+English and Chinese pages, effective December 17, 2026, for the current offline version 0.1.6 and later versions with the same data practices:
+
+- Privacy Policy: <https://leo0912v-hue.github.io/arrow-legal/arrow-bloom-cozy-puzzle/privacy-policy.html>
+- Technical Support: <https://leo0912v-hue.github.io/arrow-legal/arrow-bloom-cozy-puzzle/support.html>
+- Terms of Use: <https://leo0912v-hue.github.io/arrow-legal/arrow-bloom-cozy-puzzle/terms-of-use.html>
+
+The current game has 5,000 arrow-puzzle levels, 200 flower chapters, automatic flower collection, 25-piece chapter artwork, local coins and tools, daily check-ins, and up to five attempts recovering once every 30 minutes. Flower Crown Summit uses 49 simulated opponents; the nickname and built-in avatar stay local. There is no player account, developer cloud save, connected advertising SDK, analytics, attribution, third-party crash-reporting SDK, in-app purchase, or subscription. Optional rewarded-ad actions currently report unavailable. Contact: `leo0912v@gmail.com`.
+
+These documents describe the current implementation. Update actual providers, data, purposes, retention, choices and store disclosures before introducing materially different processing, and obtain any required consent.
+
 ## Yarn to Art
 
 English and Chinese pages for the offline 0.29.0 preview and later versions with the same data practices, updated December 16, 2026:
