@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Arrow Bloom: Cozy Puzzle — How local game data, support correspondence and website visits are handled. English and Chinese.">
+  <meta name="description" content="Arrow Bloom: Cozy Puzzle — How local game data, optional iOS analytics, reminders, support correspondence and website visits are handled. English and Chinese.">
   <title>Privacy Policy · Arrow Bloom: Cozy Puzzle</title>
   <link rel="canonical" href="https://leo0912v-hue.github.io/arrow-legal/arrow-bloom-cozy-puzzle/privacy-policy.html">
   <link rel="stylesheet" href="../styles.css">
@@ -13,14 +13,14 @@
     <a class="back" style="color: #f4efff" href="../index.html">← Arrow Legal</a>
     <p class="eyebrow">Arrow Bloom: Cozy Puzzle</p>
     <h1>Privacy Policy</h1>
-    <p>How local game data, support correspondence and website visits are handled.</p>
+    <p>How local game data, optional iOS analytics, reminders, support correspondence and website visits are handled.</p>
   </div></header>
   <main><article id="en">
-    <p class="meta">Effective date and last updated: December 17, 2026 · <a href="#zh" lang="zh-Hans">中文全文</a></p>
+    <p class="meta">Effective date and last updated: December 20, 2026 · <a href="#zh" lang="zh-Hans">中文全文</a></p>
     <nav aria-label="Arrow Bloom documents"><p><strong aria-current="page">Privacy Policy</strong> · <a href="support.html">Technical Support</a> · <a href="terms-of-use.html">Terms of Use</a></p></nav>
 
-    <p>This Privacy Policy applies to <strong>Arrow Bloom: Cozy Puzzle</strong> (the “App”), provided by Leo0912v (“we” or “us”). It describes the current offline implementation, version <strong>0.1.6</strong>, and later versions with the same data practices. Privacy contact: <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>.</p>
-    <div class="notice">The current game works offline. There is no player account, developer cloud save, active advertising service, analytics, attribution, third-party crash-reporting SDK, in-app purchase, or subscription. The game does not automatically upload your progress, local profile, device identifiers, or diagnostic reports to us.</div>
+    <p>This Privacy Policy applies to <strong>Arrow Bloom: Cozy Puzzle</strong> (the “App”), provided by Leo0912v (“we” or “us”). It covers the iOS 1.0 update prepared on December 20, 2026 (game content 0.1.8), including optional GameAnalytics, and later versions with the same practices. Earlier builds without analytics and the current Android 0.1.8 build do not start this analytics service. Privacy contact: <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>.</p>
+    <div class="notice">The game can be played offline and has no player account, developer cloud save, active advertising or attribution service, in-app purchase, or subscription. On iOS, optional GameAnalytics is available only after you accept the current service notice. Closing the notice keeps gameplay available without starting analytics. Game progress and rewards continue to be stored locally.</div>
 
     <h2>1. Information stored locally</h2>
     <p>The App stores completed levels and first-completion records, collected flower types and counts, artwork and chapter collection records, coins, tool inventory, daily check-in dates and rewards, game-attempt recovery times and unfinished-round markers, and music, sound and vibration preferences on your device. Local reward receipts are used to prevent duplicate grants.</p>
@@ -30,11 +30,15 @@
 
     <h2>2. Permissions and automatic collection</h2>
     <p>The current game does not request access to contacts, camera, microphone, photo library or precise location. It does not register a push-notification token. On supported devices, vibration is used only for gameplay feedback when enabled in settings. The current Android build requests vibration permission and does not request Internet permission.</p>
-    <p>There is no advertising identifier access, cross-app tracking, automatic gameplay analytics upload or third-party crash-report upload in this implementation. We do not sell personal information or share it for targeted advertising.</p>
+    <p>If you choose to enable GameAnalytics, the SDK may process device or pseudonymous identifiers, session and device information, gameplay and interaction events, performance information, diagnostic or crash information, and approximate location derived from your IP address to help us understand game use and improve reliability. GameAnalytics is provided by GameAnalytics ApS. See <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics Privacy Policy</a> for its processing, retention and rights information. We do not send your locally chosen nickname or the contents of your collection save as analytics fields. Where the iOS system grants tracking permission, the SDK may access the advertising identifier for measurement. The iOS system separately controls tracking permission; declining tracking does not prevent normal gameplay. You can disable Usage analytics in Settings to stop further analytics event submission. This does not automatically erase data previously processed by the provider; contact support for related requests.</p>
+
+    <p>Optional analytics is based on your consent where applicable. Closing the service notice or switching Usage analytics off does not remove your game progress. Adding another optional provider requires a new service notice; the current analytics consent does not enable AppsFlyer or MAX.</p>
+    <p>For game analytics processed on a developer’s behalf, GameAnalytics currently states maximum periods including up to twelve months for event-level and player-level aggregated data, up to thirty days for truncated IP addresses, and up to four years of interactive access to detailed data. Some non-identifying aggregated statistics may be retained for historical trends; data may be deleted sooner. These limits are governed by its Data Processing Addendum. Contact our privacy address for requests; disabling collection does not itself delete previously processed data.</p>
+    <p>Local reminders use the device’s notification system after its separate authorization. At most three one-time reminders are scheduled locally for the next 08:00, 11:30 and 20:00 in your time zone; no remote push token or notification server is used. Turn Local reminders off in settings or manage authorization in system settings. Rating invitations use Apple’s system review interface; we do not receive your chosen rating from that interface.</p>
 
     <h2>3. Advertising, payments and future services</h2>
-    <p>Some dialogs offer an optional “watch ad” action for coins, revival, an extra attempt or a daily bonus. No advertising provider or advertising SDK is connected in the current version. These actions report that ads are unavailable; pressing a button does not itself play an ad, authorize tracking or grant an ad reward. Coins and tools are local game resources, not real-money purchases.</p>
-    <p>Before a future release activates advertising, analytics, online accounts, cloud saves, purchases or materially different processing, we will update this policy with the actual providers, data, purposes, retention and choices, update relevant store disclosures, and obtain any permission or consent required by law or the platform. Agreement to the Terms of Use does not authorize undisclosed future tracking.</p>
+    <p>Some dialogs offer an optional “watch ad” action for coins, revival, an extra attempt or a daily bonus. Advertising and attribution SDK code is included in the iOS build for future integration, but AppLovin MAX and AppsFlyer have no configured credentials and are not initialized in this version. These actions report that ads are unavailable; pressing a button does not itself play an ad, authorize tracking or grant an ad reward. Coins and tools are local game resources, not real-money purchases.</p>
+    <p>Before a future release activates advertising, another analytics or attribution provider, online accounts, cloud saves, purchases or materially different processing, we will update this policy with the actual providers, data, purposes, retention and choices, update relevant store disclosures, and obtain any permission or consent required by law or the platform. Agreement to the Terms of Use does not authorize undisclosed future tracking.</p>
 
     <h2>4. Information you choose to send for support</h2>
     <p>If you email <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Support">leo0912v@gmail.com</a>, we receive your email address, message and any device details, screenshots, recordings or files you voluntarily attach. We use this information to answer you, investigate the issue and maintain necessary support records. The App does not automatically send support messages, screenshots, logs or saves.</p>
@@ -51,25 +55,29 @@
     <p>For access, correction, deletion, restriction, objection, a copy, or other rights available under applicable law concerning information we actually hold, email <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a> with “Arrow Bloom Privacy Request.” We may ask for information reasonably necessary to locate and verify the request and will explain any legal reason it cannot be fulfilled. You may contact your local data-protection authority where applicable.</p>
 
     <h2>7. Children, policy changes and contact</h2>
-    <p>The current App does not knowingly collect or transmit children’s personal information to us or third-party SDK services. If you believe a child has sent personal information through support, contact us so we can investigate and delete it as appropriate. A store age rating does not replace any parental consent required by law.</p>
+    <p>The App is not directed specifically to children. Optional analytics is not started without accepting its notice. Where parental permission is required, a parent or guardian must make that decision before optional analytics is enabled. If you believe a child has sent personal information through support, contact us so we can investigate and delete it as appropriate. A store age rating does not replace any parental consent required by law.</p>
     <p>Changes will be published at this URL with an updated date, with additional notice or consent where required. Provider and privacy contact: Leo0912v, <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>.</p>
 
     <section id="zh" lang="zh-Hans" aria-label="中文隐私政策">
       <h2>隐私政策（中文）</h2>
       <p><a href="#en" lang="en">Read in English ↑</a></p>
 
-      <p>生效及更新日期：2026年12月17日。本政策适用于 Leo0912v（“我们”）提供的《Arrow Bloom: Cozy Puzzle》当前离线实现 <strong>0.1.6</strong> 及后续数据处理方式相同的版本。隐私联系：<a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>。</p>
-      <div class="notice">当前游戏可离线运行，没有玩家账户、开发者云存档、已启用的广告服务、统计、归因、第三方崩溃上报SDK、内购或订阅。游戏不会自动向我们上传进度、本地个人资料、设备标识或诊断报告。</div>
+      <p>生效及更新日期：2026年12月20日。本政策适用于 Leo0912v（“我们”）提供的《Arrow Bloom: Cozy Puzzle》2026年12月20日准备的 iOS 1.0 更新版（游戏内容0.1.8），包括可选 GameAnalytics，以及后续数据处理方式相同的版本。此前未包含统计的版本及当前 Android 0.1.8 版不启动该统计服务。隐私联系：<a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>。</p>
+      <div class="notice">游戏可离线游玩，没有玩家账户、开发者云存档、已启用的广告或归因服务、内购或订阅。iOS 版提供可选 GameAnalytics 统计，仅在你同意当前服务告知后启动；关闭告知仍可正常游玩且不启动统计。关卡进度与奖励继续保存在本机。</div>
       <h3>1. 本机保存的信息</h3>
       <p>游戏在本机保存已完成关卡及首通回执、花型及花朵数量、画作与花章收集记录、金币、道具库存、签到日期及奖励、游戏次数恢复时间及未完成对局标记，以及音乐、音效和震动偏好。本地奖励回执用于防止重复发奖。</p>
       <p>你编辑的昵称及所选内置头像仅保存在本机，不构成在线身份，不上传或分享给其他玩家。“花冠巅峰赛”的起止时间、本地积分、奖励记录及段位也保存在本机。该榜单由设备模拟对手生成，不是真人联网比赛，不向其他玩家发送昵称、头像或成绩。</p>
       <p>设备时间仅在本机用于签到、次数恢复及活动计时，不使用定位或服务器校时。我们没有可远程读取、同步或恢复本机存档的游戏服务器。</p>
       <h3>2. 权限及自动收集</h3>
       <p>当前游戏不请求通讯录、相机、麦克风、相册或精确位置权限，不注册推送通知标识。设备支持且设置开启时，震动仅用于操作反馈。当前Android版本仅申请震动权限，不申请联网权限。</p>
-      <p>当前实现不读取广告标识，不进行跨应用追踪，不自动上传游玩统计或第三方崩溃报告。我们不出售个人信息，也不为定向广告共享个人信息。</p>
+      <p>如你选择启用 GameAnalytics，该 SDK 可能处理设备或化名标识、会话和设备信息、游戏操作与互动事件、性能信息、诊断或崩溃信息，以及根据IP地址推断的大致位置，用于了解游戏使用情况并改善可靠性。服务由 GameAnalytics ApS 提供，处理、保留及权利说明见上方 <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics 隐私政策</a>。我们不会把你的本地昵称或收藏存档内容作为统计字段发送。仅在 iOS 系统允许跟踪时，SDK 才可能读取广告标识符用于衡量。iOS 系统单独控制跟踪许可，拒绝跟踪不影响正常游玩。你可在设置中关闭“使用情况分析”，停止后续统计事件提交；这不会自动删除服务商已经处理的数据，如有相关请求可联系技术支持。</p>
+      <p>可选统计在适用时以你的同意为依据。关闭服务告知或关闭“使用情况分析”不会删除游戏进度。今后增加其他可选服务商时须重新告知；当前统计同意不会启用 AppsFlyer 或 MAX。</p>
+      <p>对于代表开发者处理的游戏统计，GameAnalytics 当前说明的最长保留期包括：事件级和玩家级汇总数据最长12个月，缩短后的IP地址最长30天，以及最长4年的详细数据交互查询期。无法识别个人的汇总统计可能继续用于历史趋势；数据也可能更早删除，具体受其数据处理附录约束。如需行使权利请联系本政策的隐私邮箱；关闭统计不会自动删除已处理数据。</p>
+      <p>本地提醒在系统单独授权后使用设备通知功能，最多在你的本地时区下一次08:00、11:30和20:00安排三条一次性提醒，不使用远程推送标识或通知服务器。你可在设置关闭“本地提醒”，或在系统设置管理通知权限。评分邀请使用Apple系统评分界面，我们不会从该界面获得你选择的评分。</p>
+
       <h3>3. 广告、付费及未来服务</h3>
-      <p>部分弹窗有“看广告”入口，可用于金币、复活、增加次数或签到加倍。当前没有接入广告服务商或广告SDK，这些入口会提示广告不可用；点击本身不会播放广告、授权追踪或发放广告奖励。金币与道具是本地游戏资源，不是现实货币购买。</p>
-      <p>未来如启用广告、统计、在线账户、云存档、购买或重要的数据处理变更，将在实际处理前更新服务商、数据类型、用途、保留期限及选择，同步商店披露，并依法及按平台要求取得必要权限或同意。同意用户协议不代表同意未来未披露的追踪。</p>
+      <p>部分弹窗有“看广告”入口，可用于金币、复活、增加次数或签到加倍。iOS 包已包含为后续集成准备的广告和归因 SDK 代码，但 AppLovin MAX 与 AppsFlyer 尚未配置凭据，不会初始化或投放广告。这些入口会提示广告不可用；点击本身不会播放广告、授权追踪或发放广告奖励。金币与道具是本地游戏资源，不是现实货币购买。</p>
+      <p>未来如启用广告、其他统计或归因服务商、在线账户、云存档、购买或重要的数据处理变更，将在实际处理前更新服务商、数据类型、用途、保留期限及选择，同步商店披露，并依法及按平台要求取得必要权限或同意。同意用户协议不代表同意未来未披露的追踪。</p>
       <h3>4. 主动发送的支持信息</h3>
       <p>你主动向 <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Support">leo0912v@gmail.com</a> 发邮件时，我们会收到你的邮箱地址、正文，以及自愿提供的设备资料、截图、录屏或附件，仅用于答复、排查及必要支持记录。游戏不会自动发送支持邮件、截图、日志或存档。</p>
       <p>邮件由相关邮件服务商处理，本支持邮箱使用Gmail，规则见上方Google隐私政策。请勿发送密码、银行卡资料、证件或他人敏感信息。适用时，处理依据是回应你请求的服务或帮助玩家的正当利益。邮件只在解决问题、保留必要支持记录或履行法律义务所需的合理期限内保留，不用于广告；依法必须或维护合法权利所需时可能披露所持信息。</p>
@@ -81,7 +89,7 @@
       <p>本机数据持续保留，直到通过设备控制、清除应用存储（若支持）或删除应用移除。这可能永久清除关卡、花朵及画作收藏、金币、道具、次数、活动记录及设置。独立系统备份由相应平台管理。我们无法远程删除或恢复只存在你设备上的数据；游戏没有账户可注销。</p>
       <p>对于我们实际持有的信息，如需依法行使查阅、更正、删除、限制、反对、获取副本或其他权利，请发邮件至 <a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>，主题注明“Arrow Bloom 隐私请求”。我们可能要求合理必要的信息以核实及定位请求，并说明依法无法执行的原因。适用时，你可向当地数据保护机构投诉。</p>
       <h3>7. 儿童、政策更新及联系</h3>
-      <p>当前游戏不会明知而向我们或第三方SDK服务收集、传输儿童个人信息。如认为儿童已通过支持渠道发送个人信息，请联系我们核查并酌情删除。商店年龄分级不替代法律要求的监护人同意。</p>
+      <p>本应用不专门面向儿童，未同意服务告知时不会启动可选统计。依法需要监护人同意的，应由监护人在启用可选统计前作出决定。如认为儿童已通过支持渠道发送个人信息，请联系我们核查并酌情删除。商店年龄分级不替代法律要求的监护人同意。</p>
       <p>政策更新会在本页注明日期，并依法另行通知或取得同意。提供者及隐私联系：Leo0912v，<a href="mailto:leo0912v@gmail.com?subject=Arrow%20Bloom%3A%20Cozy%20Puzzle%20Privacy%20Request">leo0912v@gmail.com</a>。</p>
 
     </section>
