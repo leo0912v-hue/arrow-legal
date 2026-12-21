@@ -14,9 +14,9 @@ The current game has 5,000 arrow-puzzle levels, 200 flower chapters, automatic f
 
 These documents describe the current implementation. Update actual providers, data, purposes, retention, choices and store disclosures before introducing materially different processing, and obtain any required consent.
 
-## Yarn to Art
+## Yarn to Art: Line Puzzle
 
-English and Chinese pages for the offline 0.29.0 preview and later versions with the same data practices, updated December 16, 2026:
+English and Chinese pages for the offline 0.29.0 preview and later versions with the same data practices, updated December 21, 2026:
 
 - Privacy Policy: <https://leo0912v-hue.github.io/arrow-legal/yarn-to-art/privacy-policy.html>
 - Technical Support: <https://leo0912v-hue.github.io/arrow-legal/yarn-to-art/support.html>
