@@ -2,6 +2,18 @@
 
 Static GitHub Pages site for product privacy policies, support pages, and terms of use.
 
+## Harbor Days: Arrow Puzzle
+
+English and Chinese pages, effective December 24, 2026, for Android 0.5.0 and versions with the same data practices:
+
+- Privacy Policy: <https://leo0912v-hue.github.io/arrow-legal/harbor-days-arrow-puzzle/privacy-policy.html>
+- Technical Support: <https://leo0912v-hue.github.io/arrow-legal/harbor-days-arrow-puzzle/support.html>
+- Terms of Use: <https://leo0912v-hue.github.io/arrow-legal/harbor-days-arrow-puzzle/terms-of-use.html>
+
+The in-app display name is Harbor Days. Progress, collections, coins, shared tools, energy, daily challenges, daily gifts and Harbor Wishes records remain local. No player account, developer cloud save, active ad/analytics/attribution/crash-reporting SDK, real-money IAP or subscription is present. HTTPS level-content downloading is supported but has no configured production source in the reviewed release. Android declares Internet and vibration permissions and disables standard automatic app backup. Contact: `leo0912v@gmail.com`.
+
+These pages describe this product independently; other products' SDKs, rankings, reminders and payment flows are not inherited.
+
 ## Arrow Bloom: Cozy Puzzle
 
 English and Chinese pages, effective December 17, 2026, for the current offline version 0.1.6 and later versions with the same data practices:
