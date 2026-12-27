@@ -2,6 +2,18 @@
 
 Static GitHub Pages site for product privacy policies, support pages, and terms of use.
 
+## Car Jam：Puzzle Master
+
+English and Chinese pages, effective December 27, 2026, for the current offline Android 0.5.0 version and versions with the same data practices. Existing development builds may still display `CarArrow`:
+
+- Privacy Policy: <https://leo0912v-hue.github.io/arrow-legal/car-jam-puzzle-master/privacy-policy.html>
+- Technical Support: <https://leo0912v-hue.github.io/arrow-legal/car-jam-puzzle-master/support.html>
+- Terms of Use: <https://leo0912v-hue.github.io/arrow-legal/car-jam-puzzle-master/terms-of-use.html>
+
+The current version has 74 car-and-arrow campaign levels, local coins, a seven-visit check-in cycle and opt-in personal 24-hour tasks. Progress, unfinished puzzles, rewards and preferences remain local. There is no player account, developer cloud save, advertising, analytics, attribution, third-party crash-reporting SDK, real-money IAP or subscription. The reviewed Android package declares no app permissions, including no Internet permission, and disables standard automatic app backup. Contact: `leo0912v@gmail.com`.
+
+The public product name does not imply that existing binaries have been renamed or released. Update disclosures before introducing materially different processing or paid services.
+
 ## Harbor Days: Arrow Puzzle
 
 English and Chinese pages, effective December 24, 2026, for Android 0.5.0 and versions with the same data practices:
